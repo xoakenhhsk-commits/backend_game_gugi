@@ -1,0 +1,326 @@
+{
+  "players": [
+    {
+      "id": "56a1ea66-6f61-4059-901a-4af02039bc3f",
+      "name": "Chau Va Dút",
+      "avatar": "student",
+      "money": null,
+      "exp": null,
+      "level": 1,
+      "totalEarned": null,
+      "totalClicks": 109,
+      "currentMap": "street",
+      "incomePerSecond": 1,
+      "clickPower": 1,
+      "npcSpawnRate": 1,
+      "inventory": [],
+      "equippedItems": [],
+      "quests": [],
+      "completedQuests": [],
+      "createdAt": 1774510636156,
+      "updatedAt": 1774510948325
+    },
+    {
+      "id": "8be384d7-af93-4a1e-9d10-e79e5bf95e5c",
+      "name": "vunguyencoder",
+      "avatar": "seller",
+      "money": 12962,
+      "exp": 785.7000000000425,
+      "level": 7,
+      "totalEarned": 12962,
+      "totalClicks": 131,
+      "currentMap": "street",
+      "incomePerSecond": 1,
+      "clickPower": 1,
+      "npcSpawnRate": 1,
+      "inventory": [],
+      "equippedItems": [],
+      "quests": [],
+      "completedQuests": [],
+      "createdAt": 1774510738423,
+      "updatedAt": 1774524765641
+    },
+    {
+      "id": "f9a73c17-b9d6-4394-b54d-9f5d8df54bed",
+      "name": "Chau Va Dút",
+      "avatar": "seller",
+      "money": null,
+      "exp": null,
+      "level": 1,
+      "totalEarned": null,
+      "totalClicks": 81,
+      "currentMap": "street",
+      "incomePerSecond": 1,
+      "clickPower": 1,
+      "npcSpawnRate": 1,
+      "inventory": [],
+      "equippedItems": [],
+      "quests": [],
+      "completedQuests": [],
+      "createdAt": 1774510974421,
+      "updatedAt": 1774512648883
+    }
+  ],
+  "items": [
+    {
+      "id": "better_sign",
+      "name": "Better Sign",
+      "type": "upgrade",
+      "description": "+1 income/sec",
+      "price": 50,
+      "effect": "incomePerSecond",
+      "effectValue": 1,
+      "category": "upgrade"
+    },
+    {
+      "id": "loud_speaker",
+      "name": "Loud Speaker",
+      "type": "upgrade",
+      "description": "+2 income/sec",
+      "price": 150,
+      "effect": "incomePerSecond",
+      "effectValue": 2,
+      "category": "upgrade"
+    },
+    {
+      "id": "marketing_flyers",
+      "name": "Marketing Flyers",
+      "type": "upgrade",
+      "description": "+5 income/sec",
+      "price": 500,
+      "effect": "incomePerSecond",
+      "effectValue": 5,
+      "category": "upgrade"
+    },
+    {
+      "id": "neon_sign",
+      "name": "Neon Sign",
+      "type": "upgrade",
+      "description": "+10 income/sec",
+      "price": 1500,
+      "effect": "incomePerSecond",
+      "effectValue": 10,
+      "category": "upgrade"
+    },
+    {
+      "id": "digital_display",
+      "name": "Digital Display",
+      "type": "upgrade",
+      "description": "+25 income/sec",
+      "price": 5000,
+      "effect": "incomePerSecond",
+      "effectValue": 25,
+      "category": "upgrade"
+    },
+    {
+      "id": "friendly_smile",
+      "name": "Friendly Smile",
+      "type": "upgrade",
+      "description": "+0.5 click power",
+      "price": 30,
+      "effect": "clickPower",
+      "effectValue": 0.5,
+      "category": "upgrade"
+    },
+    {
+      "id": "sales_pitch",
+      "name": "Sales Pitch",
+      "type": "upgrade",
+      "description": "+1 click power",
+      "price": 100,
+      "effect": "clickPower",
+      "effectValue": 1,
+      "category": "upgrade"
+    },
+    {
+      "id": "persuasion",
+      "name": "Persuasion",
+      "type": "upgrade",
+      "description": "+2.5 click power",
+      "price": 300,
+      "effect": "clickPower",
+      "effectValue": 2.5,
+      "category": "upgrade"
+    },
+    {
+      "id": "charisma",
+      "name": "Charisma",
+      "type": "upgrade",
+      "description": "+5 click power",
+      "price": 1000,
+      "effect": "clickPower",
+      "effectValue": 5,
+      "category": "upgrade"
+    },
+    {
+      "id": "attractive_booth",
+      "name": "Attractive Booth",
+      "type": "upgrade",
+      "description": "+10% NPC spawn rate",
+      "price": 200,
+      "effect": "npcSpawnRate",
+      "effectValue": 0.1,
+      "category": "upgrade"
+    },
+    {
+      "id": "music_player",
+      "name": "Music Player",
+      "type": "upgrade",
+      "description": "+25% NPC spawn rate",
+      "price": 600,
+      "effect": "npcSpawnRate",
+      "effectValue": 0.25,
+      "category": "upgrade"
+    },
+    {
+      "id": "casual_shirt",
+      "name": "Casual Shirt",
+      "type": "cosmetic",
+      "description": "Look cool!",
+      "price": 100,
+      "effect": null,
+      "effectValue": 0,
+      "category": "clothing"
+    },
+    {
+      "id": "business_suit",
+      "name": "Business Suit",
+      "type": "cosmetic",
+      "description": "Professional look",
+      "price": 500,
+      "effect": null,
+      "effectValue": 0,
+      "category": "clothing"
+    },
+    {
+      "id": "cool_sunglasses",
+      "name": "Cool Sunglasses",
+      "type": "cosmetic",
+      "description": "Stay shady",
+      "price": 150,
+      "effect": null,
+      "effectValue": 0,
+      "category": "accessory"
+    },
+    {
+      "id": "golden_watch",
+      "name": "Golden Watch",
+      "type": "cosmetic",
+      "description": "Flex on them",
+      "price": 1000,
+      "effect": null,
+      "effectValue": 0,
+      "category": "accessory"
+    }
+  ],
+  "maps": [
+    {
+      "id": "street",
+      "name": "Street",
+      "description": "Beginner area",
+      "incomeMultiplier": 1,
+      "unlockRequirement": "none",
+      "backgroundColor": "#87CEEB",
+      "orderIndex": 0
+    },
+    {
+      "id": "night_market",
+      "name": "Night Market",
+      "description": "Bustling night market",
+      "incomeMultiplier": 1.5,
+      "unlockRequirement": "level:5",
+      "backgroundColor": "#2C3E50",
+      "orderIndex": 1
+    },
+    {
+      "id": "city_center",
+      "name": "City Center",
+      "description": "Busy city center",
+      "incomeMultiplier": 2,
+      "unlockRequirement": "level:10",
+      "backgroundColor": "#3498DB",
+      "orderIndex": 2
+    },
+    {
+      "id": "mall",
+      "name": "Shopping Mall",
+      "description": "Luxury shopping mall",
+      "incomeMultiplier": 3,
+      "unlockRequirement": "level:20",
+      "backgroundColor": "#9B59B6",
+      "orderIndex": 3
+    }
+  ],
+  "questTemplates": [
+    {
+      "id": "first_sale",
+      "name": "First Sale",
+      "description": "Make your first sale",
+      "type": "earn",
+      "target": 10,
+      "rewardMoney": 50,
+      "rewardExp": 20,
+      "difficulty": "easy"
+    },
+    {
+      "id": "earning_100",
+      "name": "Getting Started",
+      "description": "Earn $100 total",
+      "type": "earn",
+      "target": 100,
+      "rewardMoney": 100,
+      "rewardExp": 50,
+      "difficulty": "easy"
+    },
+    {
+      "id": "click_master",
+      "name": "Click Master",
+      "description": "Click 50 times",
+      "type": "click",
+      "target": 50,
+      "rewardMoney": 75,
+      "rewardExp": 30,
+      "difficulty": "easy"
+    },
+    {
+      "id": "level_up",
+      "name": "Level Up!",
+      "description": "Reach level 3",
+      "type": "level",
+      "target": 3,
+      "rewardMoney": 200,
+      "rewardExp": 100,
+      "difficulty": "medium"
+    },
+    {
+      "id": "rich_seller",
+      "name": "Rich Seller",
+      "description": "Earn $1000 total",
+      "type": "earn",
+      "target": 1000,
+      "rewardMoney": 500,
+      "rewardExp": 200,
+      "difficulty": "medium"
+    },
+    {
+      "id": "click_legend",
+      "name": "Click Legend",
+      "description": "Click 500 times",
+      "type": "click",
+      "target": 500,
+      "rewardMoney": 300,
+      "rewardExp": 150,
+      "difficulty": "hard"
+    },
+    {
+      "id": "tycoon",
+      "name": "Tycoon",
+      "description": "Earn $10,000 total",
+      "type": "earn",
+      "target": 10000,
+      "rewardMoney": 2000,
+      "rewardExp": 500,
+      "difficulty": "hard"
+    }
+  ]
+}
